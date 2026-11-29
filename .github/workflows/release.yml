@@ -57,7 +57,7 @@ jobs:
           name: cachyos
           path: dist
       - name: Install cosign
-        uses: sigstore/cosign-installer@v4.1.3
+        uses: sigstore/cosign-installer@v4.1.4
       - name: Sign image (keyless)
         working-directory: dist
         run: cosign sign-blob --yes --bundle "cachyos-$TAG.wsl.bundle" "cachyos-$TAG.wsl"
